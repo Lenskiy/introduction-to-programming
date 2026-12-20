@@ -1,0 +1,7 @@
+# Introduction to Programming
+
+Course archive for Introduction to Programming, KoreaTech, by Artem Lensky.
+
+The course website is at https://lensky.com.au/introduction-to-programming/.
+
+Licence: CC BY 4.0 for slides, sheets and exams; MIT for code and notebooks. See LICENSE.
